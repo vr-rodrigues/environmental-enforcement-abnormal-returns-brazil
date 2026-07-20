@@ -1,0 +1,28 @@
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\textit{Panel A: Event support}\\[2pt]
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Sample & Events & Treated firms & Years \\
+\midrule
+Recovered official-event roster & 162 & 27 & 2010--2025 \\
+Current complete-support official sample & 148 & 25 & 2010--2025 \\
+Current significant-impact subgroup & 16 & 9 & 2020--2025 \\
+\bottomrule
+\end{tabular}
+\vspace{5pt}
+\textit{Panel B: Outcome, controls, and baseline comparability}\\[2pt]
+\begin{tabular}{@{}p{0.31\textwidth}rrrrrrr@{}}
+\toprule
+Variable & N & Mean & SD & Median & Treat. & Control & Diff. \\
+\midrule
+Daily abnormal return (p.p.) & 103600 & -0.02 & 3.24 & -0.07 &  &  &  \\
+Baseline abnormal return (p.p.) & 9425 & -0.04 & 4.09 & -0.13 & -0.10 & -0.04 & -0.06 \\
+Firm size & 9103 & 22.79 & 1.67 & 22.70 & 26.32 & 22.74 & 3.59 \\
+Profitability (return on assets) & 9103 & 0.03 & 0.11 & 0.04 & 0.06 & 0.03 & 0.04 \\
+Leverage & 9103 & 0.66 & 0.36 & 0.63 & 0.62 & 0.66 & -0.04 \\
+\bottomrule
+\end{tabular}
+\tabnotes{\textit{Notes:} Panel A reconciles the recovered roster with the 148 events that have complete current support for every reported ATT-CAR window. Panel B uses those complete-support stacks. N for daily abnormal return counts firm-event-trading-day observations in $[-5,+5]$; baseline variables are measured once at $t=-1$. Treat. and Control are base-day means. Abnormal return is the firm close-to-close log return minus the Ibovespa log return and is not winsorized. Sources: IBAMA open data, CVM accounting data, and the current market-price panel.}
+\end{threeparttable}

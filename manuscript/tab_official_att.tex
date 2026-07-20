@@ -1,0 +1,20 @@
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcrr@{}}
+\toprule
+Comparison & Window & ATT-CAR & FDR & Events \\
+\midrule
+Any IBAMA notice vs Control Group & [0,+1] & \begin{tabular}[t]{@{}r@{}}0.19\\(0.64)\end{tabular} & 0.763 & 148 \\
+Any IBAMA notice vs Control Group & [0,+3] & \begin{tabular}[t]{@{}r@{}}1.56\\(1.58)\end{tabular} & 0.473 & 148 \\
+Any IBAMA notice vs Control Group & [0,+5] & \begin{tabular}[t]{@{}r@{}}1.98\\(1.90)\end{tabular} & 0.473 & 148 \\
+Below-median severity vs Control Group & [0,+1] & \begin{tabular}[t]{@{}r@{}}0.60\\(0.89)\end{tabular} & 0.494 & 74 \\
+Below-median severity vs Control Group & [0,+3] & \begin{tabular}[t]{@{}r@{}}3.00\\(2.63)\end{tabular} & 0.432 & 74 \\
+Below-median severity vs Control Group & [0,+5] & \begin{tabular}[t]{@{}r@{}}3.15\\(2.99)\end{tabular} & 0.432 & 74 \\
+Above-median severity vs Control Group & [0,+1] & \begin{tabular}[t]{@{}r@{}}-0.22\\(0.88)\end{tabular} & 0.936 & 74 \\
+Above-median severity vs Control Group & [0,+3] & \begin{tabular}[t]{@{}r@{}}0.13\\(1.67)\end{tabular} & 0.936 & 74 \\
+Above-median severity vs Control Group & [0,+5] & \begin{tabular}[t]{@{}r@{}}0.80\\(2.28)\end{tabular} & 0.936 & 74 \\
+\bottomrule
+\end{tabular}
+\tabnotes{\textit{Notes:} The estimator is the covariate-adjusted nonabsorbing de Chaisemartin--D'Haultf\oe{}uille (dCdH)-style event difference-in-differences (DiD). Covariates are firm size, profitability (return on assets), and leverage, measured before the event. ATT-CAR and event-level bootstrap standard errors (in parentheses) are in percentage points. Stars use 9,999-replication event-level bootstrap p-values: * $p<0.10$, ** $p<0.05$, *** $p<0.01$. FDR is the Benjamini--Hochberg-adjusted bootstrap p-value within each comparison family. Events counts treated firm-date clusters with complete support. The Control Group excludes financial-sector firms.}
+\end{threeparttable}

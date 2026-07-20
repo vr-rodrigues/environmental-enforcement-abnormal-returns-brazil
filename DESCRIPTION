@@ -1,0 +1,18 @@
+Package: environmental.enforcement.replication
+Type: Project
+Title: Replication Materials for Environmental Enforcement and Abnormal Stock Returns
+Version: 1.0.0
+Authors@R: person("Victor", "Rangel", role = c("aut", "cre"), email = "victorrsr@al.insper.edu.br", comment = c(ORCID = "0000-0002-4520-2795"))
+Description: Reproduces the revised event-study estimates, tables, and figures from frozen analytical event stacks.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.5.0)
+Imports:
+    arrow (>= 23.0.1.1),
+    dplyr (>= 1.2.0),
+    ggplot2 (>= 4.0.2),
+    readr (>= 2.1.6),
+    sandwich (>= 3.1-1),
+    stringr (>= 1.6.0),
+    tidyr (>= 1.3.2)

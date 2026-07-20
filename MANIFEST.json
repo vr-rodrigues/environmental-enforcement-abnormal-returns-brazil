@@ -1,0 +1,209 @@
+{
+    "schema_version":  1,
+    "generated_on":  "2026-07-19",
+    "package_version":  "1.0.0",
+    "file_count":  33,
+    "total_bytes":  1455827,
+    "contains_raw_source_archives":  false,
+    "contains_news_full_text":  false,
+    "files":  [
+                  {
+                      "path":  ".gitattributes",
+                      "bytes":  113,
+                      "sha256":  "e2549856c60054c5e18812288a4f776fb5f8d627abeca525c5207b5699f82a8c",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "bytes":  425,
+                      "sha256":  "60848c62e6a5e92942f1141e618fee69b60345ffe4970b556e3b9db49e60ec9e",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  "data/analysis/news_event_stack.parquet",
+                      "bytes":  176693,
+                      "sha256":  "4ecc1055a14174dd526bb6b7668a0203d6df87582e54e62e225563d81e8a01ff",
+                      "category":  "derived_analytical_data"
+                  },
+                  {
+                      "path":  "data/analysis/official_event_stack.parquet",
+                      "bytes":  857640,
+                      "sha256":  "b38594deef7b00df554adab95c9e98af61b7d39212167d381d2326672bb7b6e8",
+                      "category":  "derived_analytical_data"
+                  },
+                  {
+                      "path":  "data/README.md",
+                      "bytes":  3013,
+                      "sha256":  "8669d0cd816b2780cb69c3691c617fbe4e842f07838b458576e93398bab81215",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  "DESCRIPTION",
+                      "bytes":  664,
+                      "sha256":  "020bf28f7106089f44477dc8197aec0cdfe124dc59a9d0211c942a4dab88ef9b",
+                      "category":  "environment"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "bytes":  1070,
+                      "sha256":  "2541f2e1825e3e400f10ced4bfa6e9b4f272d3075d18d998a8c90fcca57acfa1",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  "manuscript/dcu-rbfin.bst",
+                      "bytes":  26142,
+                      "sha256":  "e6444388012a5ae1ff9eb742b3f3f269e143a10b1d11fd0c196e66165e113f5f",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_ibama_a_daily_average.pdf",
+                      "bytes":  18991,
+                      "sha256":  "a6d96ba2e436019c8886da6ddf7cd0ea171294f870053e146994ce4514939a50",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_ibama_b_daily_severity.pdf",
+                      "bytes":  22547,
+                      "sha256":  "9e5009ba562751d7347b394a13966ea3f0251bf71d544fc68c913716edcc3c69",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_ibama_c_car_average.pdf",
+                      "bytes":  20896,
+                      "sha256":  "40c206d58fbd865f2d471ab0c058d9bafd9e29aff39f21f0c096ab8cfa5088ad",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_ibama_d_car_severity.pdf",
+                      "bytes":  22404,
+                      "sha256":  "d43abf33929b5c8c96bd8606e14fb248eeeb7ee9971b53b288886e03f4f20bf6",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_news_a_daily_average.pdf",
+                      "bytes":  18950,
+                      "sha256":  "776ae0d16ab0aae4321ce9b308f71e5ab07bf30a337dee089b137da3236b5493",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_news_b_daily_visibility.pdf",
+                      "bytes":  22004,
+                      "sha256":  "1c153b19f93318a2fe868cbd48d25e41f7a18f4be78d4e50e4eb6d42d979b994",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_news_c_car_average.pdf",
+                      "bytes":  20276,
+                      "sha256":  "214dfa227da9374b28ba8dfb29fb69306965117a7bddcd4cf3468c47e969806e",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/fig_event_study_news_d_car_visibility.pdf",
+                      "bytes":  22631,
+                      "sha256":  "41df9a2a1ad87cf022bbbc32eac7920e17863583e57413f77a978b95068dee2d",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/logo.pdf",
+                      "bytes":  5041,
+                      "sha256":  "b02115fd07efd8f62f443d1257d4943a5c69e6ac14a3919a09664f888f2983ed",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/main.tex",
+                      "bytes":  45312,
+                      "sha256":  "35975574cfc1e82102ecd273fc61529cff146be5d86ba9fdeb3a34b936ab779a",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/rbfin.cls",
+                      "bytes":  12661,
+                      "sha256":  "9eef7218d265ad003435ddc428e274152021cfae1fe27fbc282d320e2316f103",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/references.bib",
+                      "bytes":  12901,
+                      "sha256":  "f76c1b1843a7dd617fcb01e2071b3d705f1c658a15d54375882b2029f1f7ad84",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_event_timing.tex",
+                      "bytes":  1441,
+                      "sha256":  "e975c851a5f25a658be379845bec90d7c7dc0c7bed6729ef7d7a2eae0ebea457",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_ibama_descriptive.tex",
+                      "bytes":  1606,
+                      "sha256":  "8079c7b450155d51927b87a2374eb335c85296ae24eea3f2e9aeb08995920dc0",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_ibama_impact.tex",
+                      "bytes":  1337,
+                      "sha256":  "134ddce501761047010b881aa49cc7c0342801d5e9e575af46945d0f25b34344",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_news_att.tex",
+                      "bytes":  950,
+                      "sha256":  "ae7ca1a1e3da0bb3a390772be90918575a4d66476f206f94c58c87d3f4aacb14",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_news_descriptive.tex",
+                      "bytes":  1454,
+                      "sha256":  "c90f5bb1cd300ff2e3fe5958fce0fce48074e0fb3efb5369a2c77853c531b8b3",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_news_salience.tex",
+                      "bytes":  1321,
+                      "sha256":  "a52ee3c006cf5fdcba6e8360a4cfb35b1dbae7ac98c6e9f5b08d36506f2f8eb6",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_official_att.tex",
+                      "bytes":  1932,
+                      "sha256":  "c038cf24b2c8b9b775fdb91c830a6fc3f34658bf35cdfc8a728775d897bbb3c2",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/tab_sample_funnel.tex",
+                      "bytes":  1179,
+                      "sha256":  "81ef2560fd4a74822068d808868fe22ab7d32e78d6b4d6a40e91baef32e7b604",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "manuscript/TEMPLATE_PROVENANCE.md",
+                      "bytes":  4614,
+                      "sha256":  "d5439055b173268325c3e4dac77fd9eaccec5baa343dd04a2648bf3d36ba5adf",
+                      "category":  "revised_manuscript"
+                  },
+                  {
+                      "path":  "NOTICE.md",
+                      "bytes":  1575,
+                      "sha256":  "613eeed3a318fe959cd5c6fd0a5cdbea22aed88ae613c19f5c59fbc809d28744",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  5259,
+                      "sha256":  "a6053a1f58535bcb799c276fd97431a2e77315f1503759b01e5220ca9eae39d2",
+                      "category":  "documentation_and_licensing"
+                  },
+                  {
+                      "path":  "renv.lock",
+                      "bytes":  96660,
+                      "sha256":  "f298cf147630b0988a7e14a266319b5c698e6f52557765e410ec55516ce110e5",
+                      "category":  "environment"
+                  },
+                  {
+                      "path":  "run_replication.R",
+                      "bytes":  26125,
+                      "sha256":  "a2aa13ed11c25160c4f67afa6bcacddadfde6553b6d354ae2d8ddfa23a9c8670",
+                      "category":  "replication_code"
+                  }
+              ]
+}

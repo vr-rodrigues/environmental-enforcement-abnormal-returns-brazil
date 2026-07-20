@@ -1,0 +1,25 @@
+# Generated replication outputs
+/output/
+/output-*/
+
+# Local R environments and sessions
+/.Rhistory
+/.RData
+/.Rproj.user/
+/renv/library/
+/renv/staging/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+~$*
+
+# LaTeX build products (source PDFs under manuscript/ remain tracked)
+/manuscript/*.aux
+/manuscript/*.bbl
+/manuscript/*.blg
+/manuscript/*.fdb_latexmk
+/manuscript/*.fls
+/manuscript/*.log
+/manuscript/*.out
+/manuscript/*.synctex.gz

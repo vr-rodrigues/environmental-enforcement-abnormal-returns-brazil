@@ -1,0 +1,17 @@
+\begin{threeparttable}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcrr@{}}
+\toprule
+Comparison & Window & ATT-CAR & FDR & Events \\
+\midrule
+Other material notices vs Control Group & [0,+1] & \begin{tabular}[t]{@{}r@{}}0.71\\(0.64)\end{tabular} & 0.267 & 132 \\
+Other material notices vs Control Group & [0,+3] & \begin{tabular}[t]{@{}r@{}}2.63\\(1.69)\end{tabular} & 0.163 & 132 \\
+Other material notices vs Control Group & [0,+5] & \begin{tabular}[t]{@{}r@{}}3.29\\(2.04)\end{tabular} & 0.163 & 132 \\
+Significant impact vs Control Group & [0,+1] & \begin{tabular}[t]{@{}r@{}}-4.09*\\(2.16)\end{tabular} & 0.058 & 16 \\
+Significant impact vs Control Group & [0,+3] & \begin{tabular}[t]{@{}r@{}}-7.23**\\(3.22)\end{tabular} & 0.036 & 16 \\
+Significant impact vs Control Group & [0,+5] & \begin{tabular}[t]{@{}r@{}}-8.88**\\(3.64)\end{tabular} & 0.036 & 16 \\
+\bottomrule
+\end{tabular}
+\tabnotes{\textit{Notes:} Definitions and inference follow Table~\ref{tab:official_att}. Significant impact is the official administrative classification of material environmental effect. Other material notices have a positive $[0,+5]$ point estimate, but it is not statistically significant after false-discovery-rate adjustment. The significant-impact subgroup is small and should be interpreted cautiously.}
+\end{threeparttable}

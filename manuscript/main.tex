@@ -1,0 +1,336 @@
+\documentclass{rbfin}
+
+\usepackage{graphicx}
+\usepackage{threeparttable}
+\usepackage{tabularx}
+\usepackage{microtype}
+
+% The recovered author class defaults to a draft watermark. Disable it for the
+% clean revised proof while remaining compatible with the journal's class.
+\ifdefined\SetWatermarkText
+  \SetWatermarkText{}
+\fi
+
+\graphicspath{{./}}
+\hypersetup{pdfauthor={Victor Rangel}, pdftitle={Environmental Enforcement and Abnormal Stock Returns}, pdfsubject={Brazilian Review of Finance submission}}
+
+\newcommand{\tabnotes}[1]{\par\vspace{3pt}\noindent\begin{minipage}{\linewidth}\footnotesize #1\end{minipage}}
+\newcommand{\attcar}{\ifmmode\operatorname{ATT\text{-}CAR}\else ATT-CAR\fi}
+
+\begin{document}
+\selectlanguage{english}
+\frenchspacing
+\onehalfspacing
+
+\title{Environmental Enforcement and Abnormal Stock Returns:\ Causal Evidence from Brazil}
+\otitle{Fiscaliza\c{c}\~ao Ambiental e Retornos Acion\'arios Anormais: Evid\^encia Causal do Brasil}
+\shorttitle{Environmental Enforcement and Abnormal Returns}
+\nota{}
+\author{
+\bf{Victor Rangel}%
+\footnote{Contact: \email{victorrsr@al.insper.edu.br}.}\\
+Insper\\
+\href{https://orcid.org/0000-0002-4520-2795}{ORCID: https://orcid.org/0000-0002-4520-2795}
+}
+\autor{Victor Rangel}
+
+\maketitle
+\pagina{1}
+\rbfd{Brazilian Review of Finance, manuscript submission.}
+\rbfc{}
+\rbfe{Brazilian Review of Finance}
+\noindent
+
+\begin{abstract}
+\foreignlanguage{english}{%
+\textbf{Abstract}\ This paper studies whether environmental enforcement changes stock prices in Brazil. I combine IBAMA infraction notices, market and accounting data, and hand-curated environmental news involving listed firms. The design is a causal financial event study: daily abnormal returns are compared with a contemporaneous Control Group, and the cumulative abnormal return is the sum of daily treatment effects. Average official IBAMA notices do not generate a robust negative response. In the primary $[0,+5]$ window, notices classified as having significant environmental impact produce an ATT-CAR of -8.88 percentage points, while strict environmental news produces an ATT-CAR of -6.07 percentage points. These samples are small, but the estimates support a selective pattern: Brazilian investors do not mechanically price the average administrative enforcement record; they react when environmental information is material, public, or both.
+
+\textbf{Keywords}: environmental enforcement; abnormal returns; event studies; media coverage; Brazil.\\
+\textbf{JEL Code}: G14, Q58, C23.
+}
+
+\vspace{6pt}
+\foreignlanguage{brazil}{%
+\textbf{Resumo}\ Este artigo estuda se a fiscaliza\c{c}\~ao ambiental altera pre\c{c}os acion\'arios no Brasil. Combino autos de infra\c{c}\~ao do IBAMA, dados de mercado e cont\'abeis e not\'icias ambientais curadas manualmente sobre firmas listadas. O desenho \'e um estudo de eventos financeiro causal: retornos anormais di\'arios s\~ao comparados a um grupo de controle contempor\^aneo, e o retorno anormal acumulado \'e a soma dos efeitos di\'arios de tratamento. Autos m\'edios do IBAMA n\~ao geram resposta negativa robusta. Na janela principal $[0,+5]$, autos com impacto ambiental significativo produzem ATT-CAR de -8,88 pontos percentuais, enquanto not\'icias ambientais estritas produzem ATT-CAR de -6,07 pontos percentuais. As amostras s\~ao pequenas, mas os resultados sustentam um padr\~ao seletivo: investidores brasileiros reagem quando a informa\c{c}\~ao ambiental \'e material, p\'ublica, ou ambas.
+
+\textbf{Palavras-chave}: fiscaliza\c{c}\~ao ambiental; retornos anormais; estudos de evento; cobertura da m\'idia; Brasil.\\
+\textbf{C\'odigo JEL}: G14, Q58, C23.
+}
+\end{abstract}
+
+\section{Introduction}
+%==========================================================================
+
+Do equity markets penalize firms involved in environmental enforcement? The question matters because environmental events can reveal expected fines, remediation costs, legal liabilities, regulatory scrutiny, operational weaknesses, and reputational damage. But these channels affect stock prices only when investors learn about the event and believe that it changes expected cash flows or discount rates. An administrative record and an information shock are therefore related, but not identical.
+
+Brazil is a useful setting for this distinction. Federal environmental enforcement generates detailed public records, yet many notices are low visibility, financially small, issued to subsidiaries, or difficult to map to the listed parent firm. At the same time, Brazil has highly visible environmental accidents and enforcement episodes in mining, oil and gas, sanitation, logistics, and infrastructure. The empirical question is not whether every environmental record should move prices. It is when environmental information becomes sufficiently material or visible to be priced.
+
+This paper estimates the short-window effect of environmental enforcement and adverse environmental news on abnormal stock returns of Brazilian listed firms. I study two information layers. The first is official enforcement: material IBAMA infraction notices matched to listed firms or corporate groups, including a smaller subgroup whose administrative record classifies the environmental impact as significant. The second is public visibility: hand-curated newspaper events that report environmental accidents or damages and explicitly identify the listed firm, asset, subsidiary, or corporate group.
+
+The methodological contribution is to connect cumulative abnormal returns with causal reasoning. In a conventional event study, the CAR is often the treated firm's abnormal return summed over a short window. That statistic is familiar in finance, but it does not by itself define the untreated counterfactual. Following recent work that reframes financial event studies as causal estimands \citep{goldsmithpinkham2025causal}, I define the \attcar{} as the sum of daily treatment effects on abnormal returns. The object answers how much the treated firm underperformed or outperformed event-stack control firms that were not hit by the same environmental information in the same trading window.
+
+The design is deliberately short-window. For each event, I construct a stacked panel of trading days around the event date. The treated unit is the firm associated with the IBAMA notice or news event; the Control Group contains nonfinancial firms observed in the same trading window that were not hit by the relevant environmental event. The reported windows are $[0,+1]$, $[0,+3]$, and $[0,+5]$, with the trading day immediately before the event as the universal base period. Repeated events are central to the setting, so the main specification treats treatment as nonabsorbing.
+
+The results are selective. The average official IBAMA notice does not generate a robust negative market reaction. In the main covariate-adjusted nonabsorbing specification, the $[0,+5]$ \attcar{} is 1.98 percentage points and statistically indistinguishable from zero. Official notices with significant environmental impact point in the expected negative direction, with a $[0,+5]$ \attcar{} of -8.88 percentage points and a bootstrap false-discovery-rate (FDR)-adjusted p-value of 0.036. This subgroup contains 16 events, so I interpret it as evidence of an official materiality channel rather than as a universal enforcement penalty.
+
+The strongest public-information result comes from the news sample. Strict environmental news events generate a $[0,+5]$ \attcar{} of -6.07 percentage points, with an FDR-adjusted bootstrap p-value of 0.010. When strict news is split by outlet visibility, both major-outlet and local or specialized outlet events are negative. The contrast between official records and news suggests that investors do not mechanically punish the average administrative record; they react more clearly when environmental information reaches a public news channel.
+
+The paper contributes to three literatures. First, it contributes to research on media, attention, and asset prices by showing that public visibility helps explain when environmental information is priced \citep{tetlock2007media,engelberg2011media,barber2008attention,da2011attention,fedyk2024frontpage}. Second, it contributes to work on environmental risk, ESG, and market penalties, where prior evidence links pollution, carbon exposure, environmental disclosure, and sustainability attributes to firm value \citep{hamilton1995pollution,karpoff2005reputational,capelle2010chemical,dasgupta2006disclosure,brady2019reputational,hsu2023pollution,bolton2021carbon,hartzmark2019sustainability,krueger2020climate}. Third, it contributes to Brazilian empirical finance by connecting the national tradition of abnormal-return studies around information events \citep{dias2021corrupcao,murcia2013ratings,procianoy2006indices,santos2009opcoes} with Brazilian evidence on environmental disclosure and sustainability \citep{nogueira2011impactos,fernandes2013disclosure,nossa2009responsabilidade}.
+
+The paper proceeds as follows. Section~\ref{sec:background} develops the literature and hypotheses. Section~\ref{sec:method} describes the data, estimand, estimator, controls, and inference. Section~\ref{sec:results} reports the official IBAMA results, the news results, and the discussion. Section~\ref{sec:conclusion} concludes. Additional diagnostics are discussed where relevant and retained in the replication materials.
+
+%==========================================================================
+\section{Literature and Hypotheses}\label{sec:background}
+%==========================================================================
+
+\subsection{Environmental information and firm value}
+
+Environmental events can affect firm value through expected costs, risk premia, and reputation. Enforcement actions can imply fines, administrative sanctions, legal costs, remediation obligations, and future scrutiny. They can also reveal weak compliance systems, operational fragility, or latent liabilities. The reputational channel is economically plausible, but it should not be overstated: \citet{karpoff2005reputational} show that market losses around environmental violations often reflect legal and remediation costs rather than pure reputation. A negative abnormal return is therefore evidence of value-relevant environmental information, not by itself proof of reputational punishment.
+
+This distinction helps explain why average effects may be weak. Environmental enforcement records vary in severity, monetary size, visibility, legal meaning, and connection to the listed parent firm. A routine notice issued to a subsidiary may have little valuation content for a diversified public company, while an accident involving contamination, tailings, fuel spills, sewage discharge, or protected areas can reveal a larger operational and regulatory problem. International studies show that pollution disclosures, environmental violations, and industrial disasters can reduce firm value \citep{hamilton1995pollution,dasgupta2006disclosure,capelle2010chemical,brady2019reputational}, but they also show that the magnitude depends on the information content of the event.
+
+Brazilian studies point in the same direction. Nogueira and Angotti document reactions by oil-company stocks to environmental events \citep{nogueira2011impactos}. \citet{fernandes2013disclosure} examines negative involuntary environmental disclosure in high-pollution sectors. \citet{nossa2009responsabilidade}, in contrast, finds weaker evidence that broad social and environmental responsibility indicators explain abnormal returns. This contrast matters: markets may react more clearly to concrete adverse environmental information than to diffuse sustainability attributes.
+
+The broader finance literature also treats environmental exposure as financially material rather than only normative. \citet{hsu2023pollution} document a pollution premium, \citet{bolton2021carbon} show that carbon emissions are priced in expected returns, and \citet{krueger2020climate} report that institutional investors view climate risks as financially relevant. Evidence on sustainability rankings, corporate green bonds, and nonfinancial disclosure further shows that investors respond to environmental information when it changes expected risk, costs, demand, or investor clientele \citep{hartzmark2019sustainability,lins2017csr,flammer2021greenbonds,grewal2019nonfinancial}. These papers motivate the central distinction in this study: not every environmental record is a priced shock, but environmental information can be priced when it is material enough to change beliefs.
+
+Brazil also separates enforcement from visibility. IBAMA notices are official public records, but they may be hard for investors to find, interpret, or connect to the traded security. A news article performs a different function: it names the company or asset, describes the event, and places the information in a public channel. The empirical design therefore treats official enforcement and newspaper news as distinct information layers, not as interchangeable measures of the same treatment.
+
+\subsection{Public Information and Causal Event Studies}
+
+Financial markets do not process every public record with equal intensity. Investors allocate attention, intermediaries select what to report, and the presentation of news affects price discovery. \citet{tetlock2007media} links negative media content to price pressure, \citet{engelberg2011media} identifies a causal effect of local media coverage on trading, and \citet{barber2008attention} and \citet{da2011attention} show that investor attention changes trading behavior. \citet{fedyk2024frontpage} shows that news positioning affects how quickly information is incorporated into prices. For environmental enforcement, this literature implies that a low-visibility administrative record and a public news event may have different valuation effects even when they refer to related underlying facts.
+
+Brazilian finance already has a strong event-study tradition around information arrival. \citet{dias2021corrupcao} show that corruption-related news about B3 firms generates negative abnormal returns. Other studies examine rating announcements, index-composition changes, and governance-related announcements using abnormal returns in short windows \citep{murcia2013ratings,procianoy2006indices,santos2009opcoes}. This paper keeps that empirical language but changes the interpretation of the cumulative return. The event date is not only a marker for a before-and-after calculation; it is the point around which treated firms are compared with a contemporaneous Control Group.
+
+The causal framing follows \citet{goldsmithpinkham2025causal}, who formalize financial event studies in potential-outcomes language. It also follows the broader design-first view that causal claims should define the estimand, measurement, mechanism, and counterfactual before estimation. This logic leads to three hypotheses. \textbf{H1: Official environmental enforcement notices are associated with negative abnormal stock returns when they reveal value-relevant regulatory, legal, remediation, or operational costs.} The expected effect is not necessarily uniform across all notices, because many administrative records are small, anticipated, weakly connected to the listed parent firm, or difficult for investors to interpret. \textbf{H2: Official notices classified as having significant environmental impact generate stronger negative abnormal returns than other material notices.} This hypothesis captures the materiality channel: when the administrative record signals larger environmental damage, the market has more reason to revise expected costs and risk. \textbf{H3: Adverse environmental news events generate negative abnormal returns once they are publicly reported.} News coverage reduces information frictions by naming the firm, describing the event, and making the environmental shock easier for investors to observe and process. Because outlet coverage can also proxy underlying severity and editorial selection, the paper treats major-outlet heterogeneity as exploratory mechanism evidence rather than as a pure attention effect.
+
+%==========================================================================
+\section{Methodology}\label{sec:method}
+%==========================================================================
+
+\subsection{Data and Event Classification}
+
+The official enforcement sample comes from IBAMA's open-data dataset ``Fiscaliza\c{c}\~ao -- auto de infra\c{c}\~ao,'' which reports federal environmental infraction notices and is available through the IBAMA open-data portal.\footnote{IBAMA, Dados Abertos, ``Fiscaliza\c{c}\~ao -- auto de infra\c{c}\~ao,'' available at \url{https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao}; last accessed on July 19, 2026.} I normalize identifiers and names, map legal entities to listed firms or corporate groups, and aggregate multiple notices for the same firm and date into one firm-date event. The main official sample keeps events that are material, mapped to a listed firm, observed in the price data, and isolated within the short event window. The significant-impact subgroup uses the administrative field indicating material environmental effect.
+
+The news sample captures public visibility. Candidate articles combine firm aliases with environmental terms such as accident, pollution, spill, dam, leakage, sewage, contamination, and environmental damage. A strict news event enters the treatment sample only when the article reports an environmental accident or damage, identifies the listed firm or corporate group, has a clean public date, and is specific enough for a short trading-window design. Duplicate articles and follow-up legal stories are grouped with the original event unless they introduce a new environmental episode. Outlet-visibility heterogeneity is measured by whether the first curated event cluster appears in a predefined set of high-visibility general-interest or finance outlets. This is not a national-versus-international distinction; it separates major outlets from local, specialized, advocacy, government, union, or sectoral sources.
+
+Event dates follow the information-arrival interpretation of event studies, but the two samples differ in how close the date is to public investor attention. For IBAMA, the event date is selected from official administrative fields: the date of knowledge or notice to the offender when available, and the notice issuance date as a fallback. I retain a date-quality indicator for this choice and interpret the resulting date as official-record timing, not as proof that investors noticed the record on that exact day. For news, the event date is the first curated public report connecting the environmental event to the listed firm, asset, subsidiary, or group. These dates need not equal the date of physical harm. This distinction is central: the IBAMA design identifies valuation behavior around official administrative timing, while the news design is closer to public-information arrival.
+
+The outcome is daily abnormal return. Daily stock prices are converted to close-to-close log returns, and abnormal return is measured as the firm return minus the contemporaneous Ibovespa return. The main outcome is not winsorized, avoiding a common pooled tail cutoff across securities with different volatility. I use this transparent market-adjusted benchmark, rather than a firm-level market-model residual, because the stacked difference-in-differences design supplies the contemporaneous event-stack counterfactual. Observations require nonmissing firm and market returns. The unit is a firm-event-trading-day observation in a window from five trading days before to five trading days after the event.
+
+Table~\ref{tab:sample_funnel} reconciles the recovered event rosters with current market-data support, and Table~\ref{tab:event_timing} defines the event-date rules and source evidence for each sample.
+
+\begin{table}[htp]
+\centering
+\caption{Sample Construction Funnel}\label{tab:sample_funnel}
+\input{tab_sample_funnel.tex}
+\end{table}
+
+\begin{table}[htp]
+\centering
+\caption{Event Timing and Source Definitions}\label{tab:event_timing}
+\input{tab_event_timing.tex}
+\end{table}
+
+\subsection{Estimand and Estimation}
+
+Following the causal event-study framework of \citet{goldsmithpinkham2025causal}, let $AR_{i,e,k}(1)$ and $AR_{i,e,k}(0)$ denote the abnormal return for firm $i$ in event stack $e$ on relative trading day $k$ with and without exposure to the environmental information event. The daily treatment effect on treated firm-events is
+\[
+ATT_k = E\left[AR_{i,e,k}(1)-AR_{i,e,k}(0)\mid D_{i,e}=1\right],
+\]
+The cumulative object reported in the paper is
+\[
+\attcar_{[a,b]}=\sum_{k=a}^{b} ATT_k,
+\]
+with windows $[0,+1]$, $[0,+3]$, and $[0,+5]$. Here, $D_{i,e}=1$ indicates that firm $i$ is the treated firm in event stack $e$. This is the causal analog of the cumulative abnormal return (CAR): it accumulates daily abnormal-return effects relative to an explicit Control Group.
+
+The event-study path is estimated in stacked event panels using a covariate-adjusted nonabsorbing de Chaisemartin--D'Haultf\oe{}uille (dCdH)-style event difference-in-differences (DiD) estimator for repeated treatments \citep{chaisemartin2020twfe}. For every event stack and every relative day $k\neq -1$, I first difference abnormal returns relative to the universal base day:
+\[
+\Delta AR_{i,e,k}=AR_{i,e,k}-AR_{i,e,-1}.
+\]
+The event-specific contrast is
+\[
+\widehat{\beta}_{e,k}
+=
+\Delta AR_{i(e),e,k}
+-
+\frac{1}{N_e^C}\sum_{j\in C_e}\Delta AR_{j,e,k},
+\]
+where $i(e)$ is the treated firm in stack $e$, $C_e$ is the Control Group observed in the same trading window, and $N_e^C=|C_e|$ is the number of control firms in that group. The reported daily effect averages these event-level contrasts across treated firm-events. The specification is nonabsorbing because environmental enforcement and news events are repeated short-window information shocks: a firm can be treated by one event, return to the risk set, and later be treated again by a different event. This treats each environmental episode as a new information shock and is especially relevant for official significant-impact notices and repeated news events. The motivation is consistent with the extended two-way fixed effects (ETWFE) framework, which favors flexible event-time effects and pre-treatment characteristics over traditional two-way fixed effects (TWFE) when treatment effects are heterogeneous \citep{wooldridge2025twfe}; the estimates reported here use the event-level dCdH construction above throughout.
+
+In the main conditional specification, the simple average control change in the second term is replaced by an event-day-specific regression adjustment. Within each event stack and relative day, control-firm abnormal-return changes are regressed on pre-event firm size, profitability (return on assets), and leverage. The predicted counterfactual change is then evaluated at the treated firm's pre-event characteristics and subtracted from the treated firm's own change. When the within-stack control regression is not feasible because the control set is too small or has no covariate variation, the estimator falls back to the unadjusted mean control change for that event-day contrast. This procedure keeps the event as the unit of treatment: controls receive equal weight within the local counterfactual construction, treated events receive equal weight in the reported average, and repeated appearances by the same firm remain separate information shocks.
+
+\subsection{Controls and Inference}
+
+The Control Group is defined within each event stack. It contains firms observed on the same trading days that are not hit by the relevant environmental event in that window. Banks, insurers, and other financial-sector firms are excluded from the Control Group because their accounting ratios, regulation, leverage, and return dynamics are not comparable to those of operating firms exposed to environmental events. A firm can therefore be a control in one stack and treated in another. This local definition avoids treating permanently untreated status as the relevant counterfactual in a setting with repeated short-window shocks.
+
+Controls are measured before the event. The covariate-adjusted specifications use the same vector throughout the paper: firm size, profitability (return on assets), and leverage. Sector and sustainability-index membership are not used as conditioning covariates; sector enters only through the exclusion of financial-sector firms from the Control Group and through descriptive sample counts. The controls define a covariate-adjusted counterfactual return change inside the nonabsorbing event design. They are not interpreted as a mechanical solution to selection. The goal is to align the estimand, measurement, mechanism, and counterfactual, rather than to rely on a longer control vector.
+
+Inference in the main tables and event-study figures uses a nonparametric event-level bootstrap with 9,999 replications over treated firm-event contrasts. The table entries report bootstrap standard errors below the \attcar{} estimates, stars are based on bootstrap p-values, and the adjacent FDR column reports Benjamini--Hochberg-adjusted bootstrap p-values within the window and subgroup family shown in each table. Event-study figures provide the main diagnostic for pre-event movement and leakage. The replication package also records event counts, source hashes, reconstruction checks, and the comparison between the recovered accepted estimates and the current re-estimation; all 24 principal coefficient signs are preserved.
+
+%==========================================================================
+\section{Results}\label{sec:results}
+%==========================================================================
+
+\subsection{Official IBAMA Enforcement}
+
+Table~\ref{tab:ibama_desc} summarizes the official enforcement sample. The recovered event roster contains 162 firm-date clusters involving 27 treated firms from 2010 to 2025. The current market panel supports 149 event stacks, and 148 have the complete base-day and post-event path required for every reported ATT-CAR window. The complete-support sample contains 25 treated firms; the significant-impact subgroup contains 16 events involving nine treated firms. Daily abnormal returns are centered close to zero, while treated firms are substantially larger than the Control Group. This size imbalance is not surprising in an enforcement setting involving listed firms, but it is important for interpretation: the short-window design compares abnormal returns locally, not identical firms in every pre-event characteristic.
+
+\begin{table}[htp]
+\centering
+\caption{Official IBAMA Enforcement: Sample and Descriptive Statistics}\label{tab:ibama_desc}
+\input{tab_ibama_descriptive.tex}
+\end{table}
+
+Table~\ref{tab:official_att} reports the official enforcement estimates. The average official notice does not generate a detectable negative valuation response. The main covariate-adjusted nonabsorbing specification estimates a $[0,+5]$ \attcar{} of 1.98 percentage points, with a bootstrap FDR-adjusted p-value of 0.473. The below- and above-median severity splits are also statistically indistinguishable from zero.
+
+\begin{table}[htp]
+\centering
+\caption{Official Environmental Notices}\label{tab:official_att}
+\input{tab_official_att.tex}
+\end{table}
+
+The null result is substantively meaningful. It suggests that the market does not treat the average environmental enforcement record as value-relevant information. Some notices are small relative to firm value, some are issued to subsidiaries or facilities, some may reflect known operational risks, and some may be public administratively without becoming salient to investors.
+
+Figure~\ref{fig:ibama_es} shows both the dynamic event-study path and the corresponding cumulative \attcar{} path. Panels A and B report daily effects; Panels C and D accumulate those daily effects into CAR-style estimates. The pre-event coefficients are small and centered close to zero. Post-event coefficients do not show a clear negative pattern. The figure is consistent with the table: official enforcement, on average, is not associated with an immediate negative stock-market response.
+
+\begin{figure}[htp]
+\centering
+\captionsetup[subfigure]{font=small,labelfont=bf,justification=centering}
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Average daily effects}
+\includegraphics[width=\linewidth]{fig_event_study_ibama_a_daily_average.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Daily effects by severity}
+\includegraphics[width=\linewidth]{fig_event_study_ibama_b_daily_severity.pdf}
+\end{subfigure}
+\vspace{6pt}
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Average cumulative ATT-CAR}
+\includegraphics[width=\linewidth]{fig_event_study_ibama_c_car_average.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Cumulative ATT-CAR by severity}
+\includegraphics[width=\linewidth]{fig_event_study_ibama_d_car_severity.pdf}
+\end{subfigure}
+\caption{Event Study and Cumulative ATT-CAR: IBAMA Notices}\label{fig:ibama_es}
+\tabnotes{\textit{Notes:} Points are covariate-adjusted nonabsorbing dCdH-style treatment effects on abnormal returns, in percentage points. Panels A and B report daily effects. Panels C and D report cumulative \attcar{} paths: post-event points cumulate daily effects over $[0,t]$, while pre-event points cumulate placebo effects over $[t,-2]$. The daily and cumulative panels use the same complete-support event set within the pre-event and post-event portions of the figure, so the final cumulative post-event point equals the sum of the displayed post-event daily effects. Panels B and D separate below- and above-median severity notices against the Control Group. Financial-sector firms are excluded from the Control Group. Covariates are measured before the event and include firm size, profitability, and leverage. The omitted base period is $t=-1$ and is shown as an open point fixed at zero. Error bars show 95\% event-level bootstrap confidence intervals.}
+\end{figure}
+
+Table~\ref{tab:ibama_impact} focuses on official notices classified as having significant environmental impact. Other material notices do not produce negative abnormal returns: their $[0,+5]$ point estimate is positive, 3.29 percentage points, but is not statistically significant after FDR adjustment ($p=0.163$). Significant-impact notices are different: the \attcar{} is -4.09 percentage points in $[0,+1]$, -7.23 percentage points in $[0,+3]$, and -8.88 percentage points in $[0,+5]$. The corresponding FDR-adjusted bootstrap p-values are 0.058, 0.036, and 0.036.
+
+\begin{table}[htp]
+\centering
+\caption{Official Significant Environmental Impact}\label{tab:ibama_impact}
+\input{tab_ibama_impact.tex}
+\end{table}
+
+The significant-impact subgroup is small and includes firms that can appear repeatedly in environmental data. This is why the nonabsorbing estimator is the natural main specification: it treats each firm-event as a local contrast, which is closer to the financial event-study question when a firm can experience multiple environmental events over time. The event-level bootstrap supports the negative short-window estimate, but 16 events remain a limited basis for heterogeneity inference. I therefore interpret the significant-impact result as strong evidence on economic magnitude and meaningful, sample-sensitive evidence on statistical precision.
+
+\subsection{Environmental News in the Press}
+
+Table~\ref{tab:news_desc} reports the news sample. The recovered strict-news roster contains 24 curated environmental events involving eight listed firms from 2015 to 2025. The current market panel supports 22 events involving seven firms; the two unsupported observations are CASN3 events. All 15 major-outlet events remain in the estimation sample, together with seven local or specialized events. The sample is smaller than the IBAMA sample, but the treatment date is closer to public information arrival.
+
+\begin{table}[htp]
+\centering
+\caption{Environmental News: Sample and Descriptive Statistics}\label{tab:news_desc}
+\input{tab_news_descriptive.tex}
+\end{table}
+
+Table~\ref{tab:news_att} reports the results for strict environmental news events. The estimates are consistently negative. The main covariate-adjusted nonabsorbing specification gives a $[0,+5]$ \attcar{} of -6.07 percentage points, with a bootstrap FDR-adjusted p-value of 0.010. The shorter-window estimates are -2.93 percentage points over $[0,+1]$ and -4.85 percentage points over $[0,+3]$.
+
+\begin{table}[htp]
+\centering
+\caption{Strict Environmental News}\label{tab:news_att}
+\input{tab_news_att.tex}
+\end{table}
+
+The main message is that public environmental news is priced in short windows. This pattern is consistent with the design: the news sample contains repeated firm events, and the nonabsorbing estimator aligns closely with an event-level financial study.
+
+Figure~\ref{fig:news_es} shows the daily and cumulative paths for strict news. Panels A and B report daily effects; Panels C and D show the CAR-style accumulation of those effects. The largest daily effects occur on the event day and nearby post-event days. The pre-event estimates are not all exactly zero, which is why the paper avoids claiming perfect non-anticipation. In short-window finance, some leakage or anticipation is plausible. The main cumulative effect is nevertheless concentrated after public news arrives.
+
+\begin{figure}[htp]
+\centering
+\captionsetup[subfigure]{font=small,labelfont=bf,justification=centering}
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Average daily effects}
+\includegraphics[width=\linewidth]{fig_event_study_news_a_daily_average.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Daily effects by outlet visibility}
+\includegraphics[width=\linewidth]{fig_event_study_news_b_daily_visibility.pdf}
+\end{subfigure}
+\vspace{6pt}
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Average cumulative ATT-CAR}
+\includegraphics[width=\linewidth]{fig_event_study_news_c_car_average.pdf}
+\end{subfigure}\hfill
+\begin{subfigure}[t]{0.48\textwidth}
+\caption{Cumulative ATT-CAR by outlet visibility}
+\includegraphics[width=\linewidth]{fig_event_study_news_d_car_visibility.pdf}
+\end{subfigure}
+\caption{Event Study and Cumulative ATT-CAR: Environmental News}\label{fig:news_es}
+\tabnotes{\textit{Notes:} Points are covariate-adjusted nonabsorbing dCdH-style treatment effects on abnormal returns, in percentage points. Panels A and B report daily effects. Panels C and D report cumulative \attcar{} paths: post-event points cumulate daily effects over $[0,t]$, while pre-event points cumulate placebo effects over $[t,-2]$. The daily and cumulative panels use the same complete-support event set within the pre-event and post-event portions of the figure, so the final cumulative post-event point equals the sum of the displayed post-event daily effects. Panels B and D separate strict news events by outlet visibility. Major-outlet coverage means that the first curated event cluster appeared in a predefined high-visibility general-interest or finance outlet. Local/specialized outlet coverage includes local, advocacy, government, union, sectoral, or specialized sources outside that list. Financial-sector firms are excluded from the Control Group. Covariates are measured before the event and include firm size, profitability, and leverage. The omitted base period is $t=-1$ and is shown as an open point fixed at zero. Error bars show 95\% event-level bootstrap confidence intervals.}
+\end{figure}
+
+The news result is the strongest evidence for the public-information channel. Unlike official records, news reports package the information for investors. They identify the firm, describe the environmental problem, and arrive on a public date.
+
+Table~\ref{tab:news_salience} splits strict news events by outlet visibility. Both groups are negative over $[0,+5]$. Local or specialized outlet events have a $[0,+5]$ \attcar{} of -4.93 percentage points with a bootstrap FDR-adjusted p-value of 0.067. Major-outlet events have a larger point estimate, -6.60 percentage points, with a bootstrap FDR-adjusted p-value of 0.048. Because the local/specialized cell contains only seven events, outlet visibility remains suggestive rather than a stand-alone robust heterogeneity result.
+
+\begin{table}[htp]
+\centering
+\caption{News Outlet-Visibility Heterogeneity}\label{tab:news_salience}
+\input{tab_news_salience.tex}
+\end{table}
+
+This result connects directly to the literature on information processing and investor attention, but it also disciplines the interpretation. If public visibility matters, events covered by major outlets should have stronger price effects. The point estimates are consistent with that direction, but major-outlet estimates are imprecise in this small sample. Outlet visibility may proxy latent severity, investor attention, or editorial selection, so the paper's stronger claim is that curated environmental news is priced; the within-news outlet-visibility gradient remains exploratory.
+
+\subsection{Discussion}
+
+The main estimates point to a selective pattern, not to mechanical punishment for any environmental record. The average official notice is close to zero, while significant-impact official notices and strict environmental news events generate negative abnormal returns. Other material official notices have a positive but FDR-insignificant estimate, which reinforces the conclusion that the average administrative record does not generate a uniform negative response. This pattern is consistent with the environmental event-study literature, which finds that markets react to pollution disclosures, environmental violations, and industrial disasters when those events reveal value-relevant costs or risks \citep{hamilton1995pollution,dasgupta2006disclosure,karpoff2005reputational,capelle2010chemical,brady2019reputational}. It is also consistent with \citet{karpoff2005reputational}, who caution that the market penalty around environmental violations need not be pure reputation: it can reflect expected legal costs, remediation, regulatory scrutiny, and operational disruption.
+
+The magnitudes are economically meaningful. A cumulative abnormal return of roughly five to nine percentage points over a few trading days is substantial for listed firms, especially because the outcome is abnormal return rather than raw return. The estimates do not imply that every environmental event destroys this amount of market value. They imply that, in the strict news sample and in the significant-impact official subgroup, treated firms underperform their counterfactual over the short event window. In the language of causal financial event studies, the \attcar{} is a short-window treatment effect accumulated over trading days, not merely the treated firm's realized return path \citep{mackinlay1997event,kothari2007econometrics,goldsmithpinkham2025causal}.
+
+The null average official result is therefore informative rather than disappointing. Public enforcement records can be legally relevant but weak market signals. Some notices may be small, anticipated, administratively routine, or directed at a legal entity whose connection to the listed parent is difficult for investors to assess. This interpretation fits Brazilian evidence in which concrete negative environmental disclosure is more likely to move prices than broad sustainability or responsibility measures \citep{nogueira2011impactos,fernandes2013disclosure,nossa2009responsabilidade}. It also fits the broader attention literature: information can be public without being processed by investors at the moment it enters an administrative database \citep{barber2008attention,da2011attention}.
+
+The news results sharpen the mechanism. Newspapers and digital outlets do more than repeat an environmental fact; they translate it into a firm-specific public signal by naming the company, describing the accident, and placing the event in an information channel that investors monitor. This channel is central in finance. Media tone, local coverage, investor attention, and news placement affect prices and trading behavior \citep{tetlock2007media,engelberg2011media,fang2009media,fedyk2024frontpage}. The stronger and more stable news estimates are therefore consistent with public visibility reducing information frictions. The outlet-visibility split should still be interpreted cautiously, because major-outlet coverage may capture both attention and latent event severity.
+
+Taken together, the evidence supports a two-layer interpretation of environmental information in Brazil. Official enforcement creates a potentially value-relevant signal about environmental risk, but the average administrative record is too heterogeneous to be priced uniformly. Market penalties appear when the official signal is environmentally material or when the event becomes public news. This reconciles the weak average IBAMA effect with the stronger significant-impact and news results: the relevant mechanism is not enforcement alone, and it is not media alone, but the interaction between material environmental information and investor attention.
+
+%==========================================================================
+\section{Conclusion}\label{sec:conclusion}
+%==========================================================================
+
+This paper studies whether environmental enforcement and adverse environmental news affect abnormal stock returns in Brazil. The central result is selective. Investors do not appear to penalize every official environmental notice, but they do react negatively when the information is environmentally material or becomes visible through curated news coverage.
+
+This distinction matters for both finance and environmental policy. A null average effect for official IBAMA notices does not mean that environmental enforcement is irrelevant for markets. It means that the average administrative record is a noisy signal for investors: it varies in severity, visibility, legal meaning, and connection to the listed firm. When the record indicates significant environmental impact, abnormal returns fall. When an environmental accident enters the news, abnormal returns fall consistently across all reported short windows. The market response is therefore strongest when environmental information is economically meaningful, publicly legible, or both.
+
+The interpretation remains conservative. The negative effects are reduced-form valuation responses and may combine expected fines, remediation, litigation, regulatory constraints, operational disruption, investor attention, and reputation. The event samples are small, especially for significant-impact official notices and curated environmental news. Corporate mapping from environmental legal entities to listed firms is imperfect, and short windows reduce but do not eliminate contamination from other firm news. The results should therefore be read as evidence about short-window market reactions to environmental information, not as a complete estimate of the social cost of environmental harm.
+
+The broader implication is that environmental transparency has a market dimension. Enforcement data may discipline firms only weakly if investors cannot observe, interpret, or connect the record to the traded company. Public news coverage can make the same broad class of information more salient, but it also reflects editorial selection. For Brazil, the findings suggest that the financial consequences of environmental misconduct depend not only on the existence of official enforcement, but also on the materiality and public transmission of the information.
+
+\paragraph{Acknowledgments}
+The author has no acknowledgments to declare.
+
+\paragraph{Funding}
+This research received no external funding.
+
+\paragraph{Conflict of interest}
+The author declares no conflicts of interest.
+
+\paragraph{Generative artificial intelligence}
+OpenAI Codex assisted with organizing code, reconstructing the replication workflow, and checking consistency. The researcher reviewed the materials and remains solely responsible for the data decisions, analyses, results, and manuscript.
+
+\paragraph{Data availability}
+The final analysis database, recovered event rosters, data dictionary, and provenance records are available at \url{https://github.com/vr-rodrigues/environmental-enforcement-abnormal-returns-brazil}. Source-provider terms continue to apply to underlying third-party data.
+
+\paragraph{Code availability}
+The single-command replication runner, estimation code, table sources, and figure sources are available at \url{https://github.com/vr-rodrigues/environmental-enforcement-abnormal-returns-brazil}.
+
+
+
+\bibliography{references}
+\bibliographystyle{dcu-rbfin}
+
+\end{document}
+
